@@ -16,7 +16,7 @@
 
 <span class="lang">English</span>
 <h1>Privacy Policy</h1>
-<p class="updated">Last updated 30 July 2026</p>
+<p class="updated">Last updated 27 December 2026</p>
 
 <p>Tripravel plans trips. This page describes exactly what the app stores, what
 leaves your device, and who else sees it. There is no advertising, no analytics
@@ -25,15 +25,15 @@ SDK, no tracking across other apps or websites, and nothing is sold.</p>
 <h2>What is stored</h2>
 
 <h3>Your account</h3>
-<p>You sign in with Apple, with Google, or as a guest. Guest accounts are
-anonymous and carry no name or email. If you sign in with Apple or Google we
-receive whatever that provider gives us — typically an email address and a
-display name — and store it alongside an account identifier. Authentication is
-handled by Supabase.</p>
+<p>You sign in with Apple or Google. We receive whatever that provider gives us
+— typically an email address and a display name — and store it alongside an
+account identifier. Our own server checks the sign-in and keeps you signed
+in.</p>
 
 <h3>What you create</h3>
-<p>Trips and itineraries, saved drives and their stops, expenses you log,
-packing lists, and your traveler profile. The traveler profile includes pace,
+<p>Trips and itineraries, including the hotels, arrival and departure places and
+times you add to them, saved drives and their stops, expenses you log, packing
+lists, and your traveler profile. The traveler profile includes pace,
 budget level, dietary needs, accessibility needs, things you would rather avoid,
 and a free-text note. Treat that note as you would any text you type into an
 app: whatever you write there is stored and is sent to the AI model when a plan
@@ -55,6 +55,12 @@ used, how long it took and which model answered. This exists to enforce the
 per-user limits and to know what the service costs. It contains no itinerary
 text.</p>
 
+<h3>Crash reports</h3>
+<p>If the app crashes, it sends a report the next time it opens: the app
+version, the iOS version, the device model, the kind of crash and where in the
+code it happened. The report carries no account, no device identifier and
+nothing you wrote. It is kept for 30 days.</p>
+
 <h2>Location</h2>
 <p>Tripravel asks for your location in exactly one place: the <em>Use my
 location</em> button when choosing where a drive starts. It is a single reading,
@@ -65,16 +71,18 @@ uses your location.</p>
 
 <h2>Who else processes your data</h2>
 <ul>
-  <li><strong>Supabase</strong> — accounts and database.</li>
-  <li><strong>Render</strong> — hosts the API (Frankfurt).</li>
-  <li><strong>Anthropic</strong> and <strong>DeepSeek</strong> — generate and
-      edit itineraries and packing lists. What is sent: your destinations,
-      trip length, chosen interests and your traveler profile constraints,
-      including the free-text note. Your name, email and account identifier are
+  <li><strong>Neon</strong> — database (United States).</li>
+  <li><strong>Google Cloud</strong> — hosts our server and its logs (United
+      States).</li>
+  <li><strong>Anthropic</strong> — generates and edits itineraries and packing
+      lists. What is sent: your destinations, dates and trip length, the hotels
+      and journeys you added, chosen interests, the changes you ask for and your
+      traveler profile constraints, including the free-text note. Your name, email and account identifier are
       not sent.</li>
-  <li><strong>Google Places</strong> — checks that suggested venues exist and
-      finds stops along a drive. What is sent: place names, city names and route
-      geometry. Nothing identifying you.</li>
+  <li><strong>Google Maps Platform</strong> — checks that suggested venues
+      exist, finds stops along a drive and looks up public transport between two
+      stops. What is sent: place names, city names, the coordinates of stops and
+      route geometry. Nothing identifying you.</li>
   <li><strong>Apple</strong> — maps and routing (MapKit), push delivery (APNs)
       and subscription purchases (App Store). Apple handles payment; we never
       see your card details.</li>
@@ -107,7 +115,7 @@ will point you here.</p>
 
 <span class="lang">Türkçe</span>
 <h1>Gizlilik Politikası</h1>
-<p class="updated">Son güncelleme 30 Temmuz 2026</p>
+<p class="updated">Son güncelleme 27 Aralık 2026</p>
 
 <p>Tripravel gezi planlar. Bu sayfa uygulamanın tam olarak neyi sakladığını,
 cihazından neyin çıktığını ve bunu başka kimin gördüğünü anlatır. Reklam yok,
@@ -117,13 +125,13 @@ satılmıyor.</p>
 <h2>Neler saklanıyor</h2>
 
 <h3>Hesabın</h3>
-<p>Apple, Google ya da misafir olarak giriyorsun. Misafir hesaplar anonimdir; ad
-ya da e-posta taşımaz. Apple veya Google ile girersen o sağlayıcının bize
-verdiği bilgiyi — genellikle bir e-posta ve görünen ad — hesap kimliğiyle
-birlikte saklarız. Kimlik doğrulamayı Supabase yürütür.</p>
+<p>Apple veya Google ile giriyorsun. O sağlayıcının bize verdiği bilgiyi —
+genellikle bir e-posta ve görünen ad — hesap kimliğiyle birlikte saklarız.
+Girişi kendi sunucumuz doğrular ve oturumunu açık tutar.</p>
 
 <h3>Oluşturdukların</h3>
-<p>Geziler ve programlar, kaydettiğin rotalar ve durakları, girdiğin harcamalar,
+<p>Geziler ve programlar, bunlara eklediğin oteller, varış ve dönüş yerleri ile
+saatleri, kaydettiğin rotalar ve durakları, girdiğin harcamalar,
 bagaj listeleri ve gezgin profilin. Gezgin profili tempo, bütçe düzeyi, beslenme
 tercihleri, erişilebilirlik ihtiyaçları, istemediğin şeyler ve serbest bir not
 alanı içerir. O not alanına yazdığın her şey saklanır ve bir plan üretilirken
@@ -144,6 +152,11 @@ hangi modelin yanıtladığını kaydeden bir satır yazar. Bu, kullanıcı baş
 sınırları uygulamak ve servisin maliyetini bilmek içindir. Program metni
 içermez.</p>
 
+<h3>Çökme raporları</h3>
+<p>Uygulama çökerse bir sonraki açılışında bir rapor gönderir: uygulama sürümü,
+iOS sürümü, cihaz modeli, çökmenin türü ve kodun neresinde olduğu. Raporda hesap,
+cihaz kimliği ya da yazdığın herhangi bir şey yoktur. 30 gün saklanır.</p>
+
 <h2>Konum</h2>
 <p>Tripravel konumunu tek bir yerde ister: bir sürüşün nereden başladığını
 seçerken kullandığın <em>Konumumu kullan</em> düğmesi. Tek seferlik bir
@@ -153,15 +166,18 @@ gönderilir. O düğmeye hiç dokunmazsan uygulama konumunu ne ister ne kullanı
 
 <h2>Veriyi başka kim işliyor</h2>
 <ul>
-  <li><strong>Supabase</strong> — hesaplar ve veritabanı.</li>
-  <li><strong>Render</strong> — API'yi barındırır (Frankfurt).</li>
-  <li><strong>Anthropic</strong> ve <strong>DeepSeek</strong> — programları ve
-      bagaj listelerini üretir ve düzenler. Gönderilenler: gideceğin yerler,
-      gezi uzunluğu, seçtiğin ilgi alanları ve serbest not dahil gezgin profili
-      kısıtların. Adın, e-postan ve hesap kimliğin gönderilmez.</li>
-  <li><strong>Google Places</strong> — önerilen mekânların gerçekten var olup
-      olmadığını doğrular ve yol üstündeki durakları bulur. Gönderilenler: mekân
-      adları, şehir adları ve rota geometrisi. Seni tanımlayan hiçbir şey
+  <li><strong>Neon</strong> — veritabanı (ABD).</li>
+  <li><strong>Google Cloud</strong> — sunucumuzu ve kayıtlarını barındırır
+      (ABD).</li>
+  <li><strong>Anthropic</strong> — programları ve bagaj listelerini üretir ve
+      düzenler. Gönderilenler: gideceğin yerler, tarihler ve gezi uzunluğu,
+      eklediğin oteller ve yolculuklar, seçtiğin ilgi alanları, istediğin
+      değişiklikler ve serbest not dahil gezgin profili kısıtların. Adın,
+      e-postan ve hesap kimliğin gönderilmez.</li>
+  <li><strong>Google Haritalar Platformu</strong> — önerilen mekânların gerçekten
+      var olup olmadığını doğrular, yol üstündeki durakları bulur ve iki durak
+      arasındaki toplu taşımaya bakar. Gönderilenler: mekân adları, şehir adları,
+      durakların koordinatları ve rota geometrisi. Seni tanımlayan hiçbir şey
       gitmez.</li>
   <li><strong>Apple</strong> — haritalar ve rotalama (MapKit), bildirim teslimi
       (APNs) ve abonelik satın alımları (App Store). Ödemeyi Apple yürütür; kart
